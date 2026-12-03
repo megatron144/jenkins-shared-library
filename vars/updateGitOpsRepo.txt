@@ -1,0 +1,8 @@
+Clone the GitOps repository, update image tags in k8s/overlays/local/kustomization.yaml, commit as vanguard-ci-bot, and push with rebase retries.
+
+Parameters:
+  repoUrl (String, required): HTTPS Git URL for the GitOps repo.
+  imageMap (Map, required): Map of image name -> new tag (e.g., ['debarr/vanguard-api': tag]).
+  credentialsId (String, optional): Jenkins credential ID for GitHub PAT (default: 'github-pat').
+  branch (String, optional): Target branch (default: 'main').
+  overlayDir (String, optional): Kustomize overlay directory (default: 'k8s/overlays/local').

@@ -1,0 +1,7 @@
+Scan a container image using Trivy and archive JSON + table reports.
+
+Parameters:
+  image (String, required): Full image reference (e.g., 'debarr/vanguard-api:abc1234-1').
+  severity (String, optional): Comma-separated severities (default: 'CRITICAL,HIGH').
+  exitCode (Integer, optional): Exit code when vulnerabilities match (default: 1).
+  cacheDir (String, optional): Trivy DB cache path (default: '/tmp/trivy-cache').

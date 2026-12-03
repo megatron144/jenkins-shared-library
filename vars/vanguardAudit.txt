@@ -1,0 +1,10 @@
+Compute git diff against targetBranch, submit to Vanguard-CI /api/v1/scans, poll to completion, print findings, and fail the build if severity >= failOn.
+
+Parameters:
+  apiUrl (String, required): Base URL of Vanguard-CI API.
+  apiKeyCredentialsId (String, optional): Jenkins Secret Text credential ID for X-Vanguard-Key (default: 'vanguard-api-key').
+  failOn (String, optional): Minimum severity to fail pipeline: LOW, MEDIUM, HIGH, CRITICAL (default: 'HIGH').
+  targetBranch (String, optional): Base branch for git diff (default: 'origin/main').
+  timeoutSec (Integer, optional): Max polling timeout in seconds (default: 120).
+  pollSec (Integer, optional): Polling interval in seconds (default: 3).
+  onServiceError (String, optional): Outage behavior: 'warn' or 'fail' (default: 'warn').

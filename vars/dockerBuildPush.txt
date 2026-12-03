@@ -1,0 +1,9 @@
+Build a Docker image, tag :<tag> and :latest, push to registry, and return its RepoDigest.
+
+Parameters:
+  image (String, required): Repository name (e.g., 'debarr/vanguard-api').
+  tag (String, required): Immutable build tag.
+  dockerfile (String, required): Path to Dockerfile.
+  context (String, optional): Build context directory (default: '.').
+  credentialsId (String, optional): Jenkins username/password credential ID (default: 'dockerhub-creds').
+  push (Boolean, optional): Whether to push after build (default: true).

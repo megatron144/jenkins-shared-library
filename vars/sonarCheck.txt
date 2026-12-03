@@ -1,0 +1,7 @@
+Run SonarQube static analysis and optionally enforce the Quality Gate.
+
+Parameters:
+  projectKey (String, required): SonarQube project key.
+  sonarServer (String, optional): Configured SonarQube server name (default: 'sonarqube').
+  qualityGate (Boolean, optional): Wait and abort pipeline on Quality Gate failure (default: true).
+  sources (String, optional): Source directory passed to -Dsonar.sources (default: '.').

@@ -1,0 +1,7 @@
+Run OWASP Dependency-Check across workspace dependencies and fail on CVSS threshold.
+
+Parameters:
+  scanPath (String, optional): Path to scan (default: '.').
+  failCvss (Number, optional): CVSS failure threshold 0-10 (default: 7).
+  nvdCredentialsId (String, optional): Jenkins Secret Text credential ID for NVD API key (default: 'nvd-api-key').
+  reportDir (String, optional): Output directory for reports (default: 'owasp-reports').
